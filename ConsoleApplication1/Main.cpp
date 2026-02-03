@@ -96,7 +96,7 @@ void PlayerCollision(Sprite other) {
 }
 
 void GameEventLoop(Event event) {
-    if (event.type == Event::KeyPressed && event.key.code == Keyboard::Space)
+    if (event.type == Event::KeyPressed && event.key.code == (Keyboard::Space || event.key.code == Keyboard::Up))
     {
         if (isGrounded) {
             Jump();
