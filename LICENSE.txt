@@ -1,5 +1,17 @@
 MIT License
 
+## Disclaimer
+
+This project is a fan-made recreation of *Icy Tower*.
+
+All original game assets (sprites, sounds, names, etc.)
+are the property of their respective owners and are used
+for educational and non-commercial purposes only.
+
+These assets are NOT covered by the license of this repository.
+
+This license applies to the source code only.
+
 Copyright (c) [year] [fullname]
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
